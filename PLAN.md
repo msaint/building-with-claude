@@ -1,49 +1,62 @@
-# Week 5: Ship what exists (apply)
+# Week 6: Capability bets (bet 1: Ada where the learner already is)
 
-**Dates:** Mon 16 Nov to Sun 22 Nov 2026 · about 12 hours · written Mon 16 Nov by the Monday coach
+**Dates:** Mon 23 Nov to Sun 29 Nov 2026 · **8 hours** (US Thanksgiving; Thu off) · written Mon 23 Nov by the Monday coach
 
-**Deliverable (ships Friday):** the application to Research PM, Labs, submitted by **Fri 20 Nov**, linking to a public Ada case study (`builds/ada/README.md`) and essay 1.
+**Deliverable (ships Friday):** kill-or-keep memo 1 in `essays/bet-01-ada-in-claude.md`. Does a course need its own app, or can it live inside Claude as a skill plus an MCP server? Measured on five outside users.
 
-**Gate (milestone, from the curriculum):** application submitted to Research PM, Labs by Fri 20 Nov, whatever the week 4 gate result. A missed week 4 gate is reported in the review; it does not hold the application.
+**Gate:** no gate this week. The phase gate is at week 8: three memos public, each with criteria written before the build and five outside users; at least one decision went against what you expected on Monday; agent hours and your hours logged for all three weeks. This memo is one third of it.
 
-## Carry-over from the week 4 review (gate missed, fourth week running)
+## Carry-over from the week 5 review (milestone missed, fifth gate missed in a row)
 
-State of play on Monday morning: the session work from 12 Nov is still on `claude/optimistic-bohr-gso5r4`, not `main`; `builds/` is empty; `evals/signals.md` has no rows on `main`; Ada's `evals/baselines/` holds only `openai-2026-11-10` (no Claude baseline), and Ada has had no commits since 10 Nov.
+As of Monday morning, `main` has no log entry, no signals and nothing in `builds/` or `essays/`. Ada got two more off-plan UI commits on Sunday night (`059afaf`, `23856f6`, +2,400 lines). Ada `evals/baselines/` still holds only `openai-2026-11-10`.
 
-1. **Merge the branch first.** `git checkout main && git pull && git merge origin/claude/optimistic-bohr-gso5r4 && git push`. Then replace the `_to fill in_` placeholders in the 12 Nov entry with facts, or delete them.
-2. **Case study by Tuesday night.** It is the application's main exhibit. Contents as the review listed: the bet; kill criteria labelled "written after the build"; both baselines side by side with counts and intervals; your +10 partial-answer prediction next to the result; the false-mastery risk and which eval number measures it; "Three labs, one product" with one decision you changed; what failed; what's next; link to Ada.
-3. **Sessions, with a closed prediction.** Before the first one, set the threshold (for example "2 of 3 skim before 10 minutes") and name three stumbling points.
+1. **The one fix: log the application.** If it hasn't gone out, submit it today with whatever is public. Then add a `LEARNING_LOG.md` entry with the date and time. Merge first: `git checkout main && git pull && git merge origin/claude/optimistic-bohr-gso5r4 && git push`.
+2. **Kill criteria in a commit before any code.** Fill in the Bet section below and push it before you open Ada or a new repo.
+3. **No Ada UI work this week.** The prototype is the only build. If you start something else, the tutor will name the memo and the hours left, and ask what gives way.
 
-**Cut, to fit 12 hours:** the Gemini baseline; "fix the top two problems from the week 4 sessions" (there were none) becomes "fix one only if a session shows a blocker before Thursday"; the week 4 examiner pass moves to week 8. Essay 1 does not hold the application.
+**Cut, to fit 8 hours:** the case study goes from full to v0 (one page, 45 min, Mon); essay 1 moves to week 7, where it competes with essay 2 and only one ships; the Claude baseline and holdout run are one 10-minute workflow trigger on Monday, with results read on Friday; the tool-description accuracy check moves to week 7.
+
+## Capability and source
+
+**Capability:** Claude clients load third-party **Agent Skills** (procedure that is loaded when relevant) and **MCP servers** (state and actions in your Postgres), and since Jan 2026 an MCP server can render **interactive UI inside the conversation** (MCP Apps). A course could now keep its mastery record and its review schedule without its own front end.
+**Sources:** [MCP introduction](https://modelcontextprotocol.io/docs/getting-started/intro) · [MCP Apps announcement, 26 Jan 2026](https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/) · [Interactive connectors in Claude](https://claude.com/blog/interactive-tools-in-claude) · [Agent Skills](https://www.anthropic.com/news/skills) · [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents)
+
+## Bet (Marc fills this in Monday and commits it before any building)
+
+- **User:** _who, and what they do today to learn a topic nobody made a course for_
+- **Why now:** _what could not be done six months ago, with the source_
+- **Cheapest test:** _the smallest skill + MCP server (which 3 to 4 tools?), and how 5 people get both it and the live app_
+- **Kill criteria (numbers or observable behaviours, with sample and window):** _e.g. day-2 return in Claude vs app; a lesson completed unaided in Claude_
+- **What I expect on Monday:** _the result you predict, so Friday can show if it went against you_
 
 ## Daily plan
 
 | Day | Hours | Work |
 | --- | --- | --- |
-| Mon | 2.5 | **First 15 min:** merge the branch; message Evan, Luke and Will to book Tue or Wed. Close the session prediction (threshold plus three stumbling points) and commit it. Finish the Claude eval run, commit the baseline beside the OpenAI one in Ada, and log the partial-answer result against your +10 prediction. `/log`. |
-| Tue | 2.5 | Write `builds/ada/README.md` v1 and push it tonight, rough beats private. Session 1 if booked: watch, don't help, log it in `evals/signals.md`. `/log`. |
-| Wed | 2.5 | Sessions 2 and 3; add what they did to the case study. 30 min in the Claude app's learning mode and 30 in Ada on one topic; start `essays/friction-log.md` with every break. **Scope check, Wed noon:** if fewer than 2 sessions are booked, the application goes out with the case study and the asks only, and you say so in the log. `/log`. |
-| Thu | 2.5 | Resume and site match the case study (Ada as it is, with numbers). Draft the application. Draft essay 1, 500 to 800 words, from the friction log. `/log`. |
-| Fri | 2 | **Submit the application by noon.** Publish essay 1, or log that it slipped to the weekend. Closed-book quiz, `/eval 5`, push `evals/results/`. `/log` with agent hours, your hours and a tutor rating. |
+| Mon | 2 | Merge, log the application (fix 1). Fill in the Bet and push it. Message five people, starting with Evan, Luke and Will, for Wed or Fri; at least two non-technical. Trigger Ada's `Model evaluation` workflow for Claude (`--split holdout` too). Case study v0. `/log`. |
+| Tue | 2.5 | Prototype, capped: an MCP server over Ada's existing services (start course, next activity, submit answer, mastery) plus a skill that teaches the loop. Run agents in parallel (server, skill, test script). Log agent hours vs yours. `/explain-back` on MCP. |
+| Wed | 1.5 | Sessions 1 to 3, watched, not helped; half start in Claude, half in the app. Log each in `evals/signals.md` the same day. |
+| Thu | 0 | Thanksgiving. |
+| Fri | 2 | Sessions 4 and 5. Day-2 check for Wednesday's three (from server logs, not by asking). Write and push the memo: criteria, counts, decision, what went against expectation, risks. Quiz, `/eval 6`, push `evals/results/`. `/log` with hours and a tutor rating. |
 
 ## Tutor checks
 
-- In Ada's eval report, which single number matters most for a learning product, and why? What does its interval tell a reader with this many cases?
-- Your partial-answer prediction was Claude +10. What was the result, and does the gap support your mechanism or something else?
-- The judge model also writes Ada's course plans by default. What does that do to trust in the plan scores, and what is the cheapest fix?
-- Before the sessions: three stumbling points and the one observation that would change the product. Afterwards: did it?
-- Who is Ada not for? One sentence, and what you would tell that person to use instead.
-- **Judgment (weakest with user evidence; no kill criteria exist for Ada):** write Ada's kill criteria now, labelled post-hoc. Each must be a number or an observable behaviour. Which one would Ada fail today?
-- No quiz review question: `evals/results/learner.csv` doesn't exist yet. Friday's quiz creates it.
+- Read back your kill criteria before you open the editor. Is each one a number or an observable behaviour? Rewrite any that is a feeling.
+- For this capability: what could it not do six months ago, and how do you know?
+- Workflow or agent? Inside Claude, the model decides when to call your tools. Argue which one this is, and the cost of being wrong.
+- What is the worst thing this prototype could do to a learner who trusts it? Inside Claude, who decides "mastered": your grader or the chat model? What did you do about it?
+- Which agent stalled waiting on you most on Tuesday, and what standing instruction or skill would have prevented it?
+- **User evidence (tied weakest at 1 with judgment, communication and research; judgment was targeted last week):** after session 2, write what the person did in their first three minutes as verbs only, with no adjectives. Which of your predicted stumbles happened?
+- No quiz review question: `evals/results/learner.csv` does not exist yet. Friday's quiz creates it.
 
 ## Reading and writing
 
-Anthropic's Education Report on how university students use Claude, and the learning mode announcement. Run `/explain-back` on one claim from each. **Essay 1:** what learning inside a chat app is missing, from running a course both ways. It must survive a sceptical-researcher read: every claim backed by the friction log or a session.
+[MCP introduction](https://modelcontextprotocol.io/docs/getting-started/intro) and [Writing effective tools for agents](https://www.anthropic.com/engineering/writing-tools-for-agents). Run `/explain-back` on one claim from each. **Bet memo 1:** one page, decision against the criteria as written Monday.
 
 ## User touchpoint
 
-Evan, Luke and Will, asked 11 Nov. Book them Monday for Tue or Wed. At least one is not technical and one has never had Ada explained. One stranger finishing lesson one with no account and no help is still the week 4 gate.
+Five people outside your companies: Evan, Luke and Will (asked 11 Nov, still waiting), plus two more. Book them Monday as the first task after the merge. Sessions Wed and Fri. Each needs a Claude account that can add a custom connector. Check that on Monday, or the test can't run.
 
 ## Next week
 
-Week 6, bet 1: Ada inside Claude as a skill plus an MCP server. Thanksgiving week, 8 hours. Kill criteria come before the code.
+Week 7, bet 2: an agent running part of a real business, from your operator stack. Essay 1 or 2 (one ships).
