@@ -22,3 +22,4 @@ The anchors above were rewritten for the Research PM, Labs target on 10 Nov 2026
 | 4 | 2 (provisional; Ada repo not reviewed) | 1 | 1 | 1 | 1 | Missed | Scheduled Friday review |
 | 5 | 3 (first run with Ada reviewed) | 1 | 1 | 1 | 1 | Missed (application not shown as submitted) | Scheduled Friday review |
 | 6 | 3 (held; no capability work this week) | 1 | 1 | 1 | 1 | Missed (no gate; memo 1 not shipped) | Scheduled Friday review |
+| 7 | 2 (down from 3; second week with no capability work; Ada not reviewed, repo access unavailable) | 1 | 1 | 1 | 1 | Missed (no gate; memo 1 not shipped, second attempt) | Scheduled Friday review |
