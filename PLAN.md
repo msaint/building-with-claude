@@ -1,65 +1,48 @@
-# Week 8: Capability bets (the newest capability; one complete Labs loop)
+# Week 9: Flagship (does it work? Ada's first outcome evidence)
 
-**Dates:** Mon 7 Dec to Sun 13 Dec 2026 · **10 hours, cut from 12** · written Mon 7 Dec by the Monday coach
+**Dates:** Mon 14 Dec to Sun 20 Dec 2026 · **10 hours, cut from 12** · written Mon 14 Dec by the Monday coach
 
-**Deliverable (ships Friday):** kill-or-keep memo in `essays/bet-01-ada-in-claude.md`. One complete Labs loop: capability named, Bet section committed before code, prototype capped at 8 hours, at least three outside people watched, decision against the criteria.
+**Deliverable (ships Friday 18 Dec):** `essays/outcome-eval-part-1.md`, one page with three things in it. First, second-labeller agreement on 20 of Ada's grading cases, given as counts and Cohen's kappa. Second, the day-7 outcome protocol, written and pushed *before* the first learner session. Third, a day-0 table for at least 3 outside learners who did a first session. Their day-7 reviews come due in week 10 and get reported then.
 
-**Gate (curriculum, unchanged):** three kill-or-keep memos public, each with criteria written before the build and five outside users; at least one decision went against what you expected on Monday; agent hours and your hours logged for all three weeks. **This gate will be missed as written: zero memos exist with five days left.** The week 7 review proposed replacing it with "one memo public, criteria committed before code, at least three outside users watched, hours logged." `CURRICULUM.md` is yours to edit, not the coach's. Make that edit on Monday, or the Friday review scores against three memos.
+**Gate (curriculum, unchanged):** the curriculum has no gate this week. The next one is week 11: 25 outside users, day-7 return rate and review success reported with counts, eval suite public with second-labeller agreement, readout done. **As written, that gate can't be met from zero users with two weeks left.** The week 8 review asked you to rewrite the weeks 9–11 gates in `CURRICULUM.md`. That file is yours to edit; the coach doesn't touch it. A suggested rewrite: "≥5 outside learners, day-7 review success with counts, second-labeller agreement public."
 
-## Carry-over (the one fix from the week 7 review): one commit that ends the silence
+## Carry-over (the one fix from the week 8 review): decide about the program, in writing, first
 
-Seven weeks with nothing of yours on `main`. `LEARNING_LOG.md` still has only the week 0 entry. `claude/optimistic-bohr-gso5r4` (your 12 Nov predictions and the Evan/Luke/Will asks) is still unmerged. **Monday, first 30 minutes, before anything else:**
-1. `git checkout main && git pull && git merge origin/claude/optimistic-bohr-gso5r4 && git push`
-2. Push one `LEARNING_LOG.md` entry with one line each. Did the application go out, and on what date? What were your hours in weeks 6 and 7? "0" is an honest answer. Then mark each carried item "week 8" or "dropped, because…". The items are the Claude baseline, the case study, the Evan/Luke/Will sessions, and the operator-stack bet.
+Eight weeks have gone by with nothing of yours on `main`. **On Monday, before any other task,** push one `LEARNING_LOG.md` entry that chooses one of these:
+- **(a) continue**, committing to this page's deliverable;
+- **(b) pause** the curriculum and the scheduled runs until a named date;
+- **(c) stop**, with the reason.
 
-**Cut this week (reduced week, because two weeks shipped nothing):** no essay. Essay 1 is still owed. Write it from this week's sessions in week 9, alongside essay 3. No case study, no Ada UI work, and no tool-description before/after measurement. The operator-stack bet (bet 2) is dropped unless you choose candidate 3 below. Ada could not be read this run (no repo-attach tool; this session's GitHub access is limited to the learning repo), so its state below comes from the 30 Nov plan. Check it yourself on Monday.
+The same entry needs four more things: whether the application went out (and when); your hours for weeks 6–8 ("0" is fine); a "do" or "drop" for the Claude baseline and the case study; and a merge of `claude/optimistic-bohr-gso5r4`, so the 12 Nov predictions count. Everything below assumes (a).
 
-## Capability and source: pick one on Monday
-
-Three candidates released in the last 60 days. **The recommended pick is 1:** it is the newest release and it makes bet 1, which is already scoped, cheaper to test.
-
-1. **MCP servers can ship skills (24 Nov 2026).** A server now carries its own procedure, so a tester adds one connector, not a connector plus a separate skill. Bet 1 becomes a single install. Source: [Claude announcements, 24 Nov](https://claude.com/blog/category/announcements). The coach found no per-post link. Find the post and cite it in the memo.
-2. **Message threads, API beta (2 Nov 2026).** The server keeps the conversation, so each request sends only the new turn. Bet: Ada's tutor keeps a learner's whole session server-side. Does that keep later turns grounded in the mastery record at lower cost? Source: [Message threads docs](https://platform.claude.com/docs/en/build-with-claude/message-threads).
-3. **Claude Fable 5.2 (9 Nov 2026), built for long-horizon agentic work.** This one sits outside learning, which shows range. Bet: an agent runs one multi-step operator job end to end from your SP-API/Shopify stack, with approval on every write. Source: [What's new in Fable 5.2](https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2).
-
-## Bet (Marc fills this in Monday and commits it before any building)
-
-- **Capability chosen, and source:**
-- **User:**
-- **What they do today:**
-- **Why now:**
-- **Cheapest test:**
-- **Kill criteria (numbers or observable behaviours, with sample and window):**
-- **What I expect on Monday:**
+**Cut this week:** essay 3, and essay 1 (still owed), both move to week 11. There's no separate static-lesson cohort, because the baseline is within-subject (see Tue). No new features in Ada. Ada was read this run: no commits since 22 Nov, only the OpenAI baseline in `evals/baselines/` (97% agreement, 0/105 false passes), and `IMPLEMENTATION_STATUS.md` says "Labels have had no second reviewer". This week closes that gap.
 
 ## Daily plan
 
 | Day | Hours | Work |
 | --- | --- | --- |
-| Mon | 1.5 | Do the backlog commit (carry-over) first. Edit the week 8 gate in `CURRICULUM.md`. Pick the capability, fill in the Bet and push it. Message Evan, Luke, Will and one non-technical person for fixed Wed/Thu slots, and log each ask in `evals/signals.md` today. |
-| Tue | 2.5 | Start the prototype; the 8-hour cap is counted from here. Run agents in parallel: server/skill, test script, session checklist. Log agent hours vs yours. Night: count confirmations. Zero by tonight is a finding for the memo. |
-| Wed | 2.5 | **Scope check, noon:** if testers can't reach the prototype, stop building. The sessions then compare Ada's live app with Claude's own learning mode. Sessions 1–2, watched, not helped. Log each in `signals.md` the same day. |
-| Thu | 2 | Session 3 (and 4 if booked). Read "Effective context engineering" and run `/explain-back` on its core claim. |
-| Fri | 1.5 | Write and push the memo: criteria as written Monday, counts, decision, what went against expectation, risks. Take the quiz, run `/eval 8` and push `evals/results/`. Run `/log` with hours and a tutor rating. |
+| Mon | 1.5 | Push the carry-over entry. Message Evan, Luke, Will and two others for a 25-minute session on Wed or Thu, and log each ask in `evals/signals.md` today. Ask one of them, or someone else careful, to be the second labeller (45 min, any day). |
+| Tue | 2.5 | **Write the protocol and push it before Wednesday:** concept pairs, the day-7 question for each, and what counts as "review success". Each learner does concept A in Ada and reads Ada's explanation of concept B as a static text (no checks), counterbalanced. Write your predictions and the result that would make you distrust Ada's "mastered" label. Then pull 20 grading cases into a blind sheet with your labels hidden. Use an agent for the sheet and the kappa script, and log agent hours vs yours. |
+| Wed | 2.5 | Sessions 1–2, watched, not helped. Log each in `signals.md` the same day: what they did, which concepts Ada marked mastered, and the day-7 date. |
+| Thu | 2 | Session 3 (4 and 5 if booked). Collect the second labels. Read "Tracing the thoughts…" and run `/explain-back` on one claim. |
+| Fri | 1.5 | Compute agreement: second labeller vs you, and Ada's grader (the OpenAI baseline verdicts) vs each of you, on the same 20. Read every disagreement. Write and push the one-pager. Take the quiz, run `/eval 9`, push `evals/results/`, then `/log` with hours and a tutor rating. |
 
 ## Tutor checks
 
-- Read back your kill criteria before you open the editor. Is each one a number or an observable behaviour? Rewrite any that is a feeling.
-- For this week's capability: what could it not do six months ago, and how do you know?
-- Workflow or agent? Argue it for this bet, with the cost of being wrong.
-- What is the worst thing this prototype could do to a user who trusts it, and what did you do about it?
-- Which agent stalled waiting on you most this week, and what standing instruction or skill would have prevented it?
-- **Judgment (tied weakest at 1; communication was targeted last week):** by Monday night, write one line for each carried item: do it this week, or drop it, and why. Then write the result that would make you kill this week's bet. If you can't write that result before Tuesday, you aren't ready to build.
-- No quiz review question: `evals/results/learner.csv` does not exist yet. Friday's quiz creates it.
+- Ada says a learner has "mastered" a concept. What evidence would convince a sceptical researcher, and do you have it?
+- Measure a model grader's agreement with your own labels on 20 cases, then with a second person's.
+- Your day-7 number will come from a handful of people. Before you see it, what can you claim, and what can't you?
+- **User evidence (weakest dimension, at 1 for eight weeks; judgment was targeted last week):** before session 1, write the day-7 review success you expect for Ada concepts vs static ones, as two numbers. Also write the one thing a learner could do in a session that would make you change Ada before week 10. Commit both before Wednesday.
+- No quiz review question: `evals/results/learner.csv` still doesn't exist. Friday's quiz creates it.
 
-## Reading and writing
+## Reading
 
-["Effective context engineering for AI agents"](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) and ["How employment is changing at Anthropic"](https://www.anthropic.com/research/employment-at-anthropic). Run `/explain-back` on one claim from the first. **Bet memo:** one page.
+["Tracing the thoughts of a large language model"](https://www.anthropic.com/research/tracing-thoughts-language-model). Run `/explain-back` on one claim, and note one product it makes cheaper to test. That note seeds essay 3 in week 11.
 
 ## User touchpoint
 
-At least three people outside your companies: Evan, Luke and Will (asked 11 Nov, still not watched) plus one non-technical person. Book them Monday; sessions Wed and Thu. For candidate 1, each tester needs a Claude account that can add a custom connector. Check this when you book.
+Five asks, three sessions minimum: Evan, Luke and Will (asked 11 Nov, never watched) plus two people who aren't technical. Book them Monday for Wed/Thu, on Ada's live site in guest mode. You also need one second labeller. **If nobody is booked by Monday night,** that's the week's main finding. Write it in the log on Tuesday, and spend Wednesday getting bookings rather than building.
 
 ## Next week
 
-Week 9, flagship: an outcome eval. Do learners retain what Ada says they mastered? Day-7 review success against a static baseline, plus second-labeller agreement. Essay 3, plus the essay 1 still owed.
+Week 10 (holiday, 8 hours): day-7 reviews come due for this week's learners, so report review success Ada vs static, with counts. Grow toward the rewritten user target and run the `docs/METRICS.md` funnel.
