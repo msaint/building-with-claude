@@ -24,3 +24,4 @@ The anchors above were rewritten for the Research PM, Labs target on 10 Nov 2026
 | 6 | 3 (held; no capability work this week) | 1 | 1 | 1 | 1 | Missed (no gate; memo 1 not shipped) | Scheduled Friday review |
 | 7 | 2 (down from 3; second week with no capability work; Ada not reviewed, repo access unavailable) | 1 | 1 | 1 | 1 | Missed (no gate; memo 1 not shipped, second attempt) | Scheduled Friday review |
 | 8 | 2 (held; Ada verified but unchanged since 22 Nov; third week with no capability work) | 1 | 1 | 1 | 1 | Missed (three memos required; zero shipped, and the reduced one-memo target missed too) | Scheduled Friday review |
+| 9 | 2 (held; Ada verified but unchanged since 22 Nov; fourth week with no capability work) | 1 | 1 | 1 | 1 | Missed (no gate; outcome one-pager not shipped, and the continue/pause/stop decision not logged) | Scheduled Friday review |
