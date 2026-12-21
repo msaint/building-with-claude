@@ -1,48 +1,43 @@
-# Week 9: Flagship (does it work? Ada's first outcome evidence)
+# Week 10: Flagship (do people come back? Run the week 9 experiment, smaller)
 
-**Dates:** Mon 14 Dec to Sun 20 Dec 2026 · **10 hours, cut from 12** · written Mon 14 Dec by the Monday coach
+**Dates:** Mon 21 Dec to Sun 27 Dec 2026 · **holiday week: 7 hours, cut from the curriculum's 8** · written Mon 21 Dec by the Monday coach
 
-**Deliverable (ships Friday 18 Dec):** `essays/outcome-eval-part-1.md`, one page with three things in it. First, second-labeller agreement on 20 of Ada's grading cases, given as counts and Cohen's kappa. Second, the day-7 outcome protocol, written and pushed *before* the first learner session. Third, a day-0 table for at least 3 outside learners who did a first session. Their day-7 reviews come due in week 10 and get reported then.
+**Deliverable (ships Wed 23 Dec, before the holiday; Sun 27 Dec at the latest):** `essays/outcome-eval-part-1.md`, one page with three things in it. First, a day-0 table for at least 3 watched outside sessions on Ada's live site. Second, second-labeller agreement on 20 grading cases, as counts and Cohen's kappa. Third, Ada's current funnel from the `docs/METRICS.md` queries, as raw counts. The day-7 reviews for these learners fall due on 28–30 Dec and get reported in week 11.
 
-**Gate (curriculum, unchanged):** the curriculum has no gate this week. The next one is week 11: 25 outside users, day-7 return rate and review success reported with counts, eval suite public with second-labeller agreement, readout done. **As written, that gate can't be met from zero users with two weeks left.** The week 8 review asked you to rewrite the weeks 9–11 gates in `CURRICULUM.md`. That file is yours to edit; the coach doesn't touch it. A suggested rewrite: "≥5 outside learners, day-7 review success with counts, second-labeller agreement public."
+**Gate (curriculum, unchanged):** the curriculum has no gate this week. The next one is week 11: "25 outside users, day-7 return rate and review success reported with counts, eval suite public with second-labeller agreement, readout done." That can't be met from zero sessions. The last two reviews asked you to rewrite it in `CURRICULUM.md`, which is your file to edit. The week 9 review suggests a rewrite: week 10 is ≥3 watched sessions plus 20 cases labelled by a second person with kappa; week 11 is day-7 review success with counts plus one readout; week 12 is the Labs memo.
 
-## Carry-over (the one fix from the week 8 review): decide about the program, in writing, first
+## Carry-over (the one fix from the week 9 review): continue, pause or stop, as your first commit
 
-Eight weeks have gone by with nothing of yours on `main`. **On Monday, before any other task,** push one `LEARNING_LOG.md` entry that chooses one of these:
-- **(a) continue**, committing to this page's deliverable;
-- **(b) pause** the curriculum and the scheduled runs until a named date;
-- **(c) stop**, with the reason.
+Ten weeks have passed with nothing of yours on `main`. **The first push this week is a `LEARNING_LOG.md` entry that picks one option:** (a) continue, committing to this page's deliverable; (b) pause until a named date; (c) stop, with the reason. Add one line on whether the application went out. **If no entry is on `main` by Wed 23 Dec, Friday's review treats it as (b), pause.** In that case, pause the Monday plan and Friday review scheduled tasks yourself, or ask Claude to do it in a live session. Nothing below applies unless you choose (a).
 
-The same entry needs four more things: whether the application went out (and when); your hours for weeks 6–8 ("0" is fine); a "do" or "drop" for the Claude baseline and the case study; and a merge of `claude/optimistic-bohr-gso5r4`, so the 12 Nov predictions count. Everything below assumes (a).
-
-**Cut this week:** essay 3, and essay 1 (still owed), both move to week 11. There's no separate static-lesson cohort, because the baseline is within-subject (see Tue). No new features in Ada. Ada was read this run: no commits since 22 Nov, only the OpenAI baseline in `evals/baselines/` (97% agreement, 0/105 false passes), and `IMPLEMENTATION_STATUS.md` says "Labels have had no second reviewer". This week closes that gap.
+**Cut:** the 25-user target, the "one change shipped from the data" (you need data first), essays 1 and 3, the Claude baseline, the case study, and any work on Ada's code. Ada was read this run. There have been no commits since 22 Nov. `evals/baselines/` holds only `openai-2026-11-10`, and `IMPLEMENTATION_STATUS.md` still says "Labels have had no second reviewer". Branch `claude/optimistic-bohr-gso5r4` holds your 12 Nov session predictions (9 lines of log and 13 of `signals.md`). Merge it on Monday so they count.
 
 ## Daily plan
 
 | Day | Hours | Work |
 | --- | --- | --- |
-| Mon | 1.5 | Push the carry-over entry. Message Evan, Luke, Will and two others for a 25-minute session on Wed or Thu, and log each ask in `evals/signals.md` today. Ask one of them, or someone else careful, to be the second labeller (45 min, any day). |
-| Tue | 2.5 | **Write the protocol and push it before Wednesday:** concept pairs, the day-7 question for each, and what counts as "review success". Each learner does concept A in Ada and reads Ada's explanation of concept B as a static text (no checks), counterbalanced. Write your predictions and the result that would make you distrust Ada's "mastered" label. Then pull 20 grading cases into a blind sheet with your labels hidden. Use an agent for the sheet and the kappa script, and log agent hours vs yours. |
-| Wed | 2.5 | Sessions 1–2, watched, not helped. Log each in `signals.md` the same day: what they did, which concepts Ada marked mastered, and the day-7 date. |
-| Thu | 2 | Session 3 (4 and 5 if booked). Collect the second labels. Read "Tracing the thoughts…" and run `/explain-back` on one claim. |
-| Fri | 1.5 | Compute agreement: second labeller vs you, and Ada's grader (the OpenAI baseline verdicts) vs each of you, on the same 20. Read every disagreement. Write and push the one-pager. Take the quiz, run `/eval 9`, push `evals/results/`, then `/log` with hours and a tutor rating. |
+| Mon | 1.5 | Push the decision entry and merge the branch. Ask Evan, Luke, Will and two people who aren't technical for a 25-minute session on Tue or Wed, and log each ask in `evals/signals.md` today. Ask one careful person to be the second labeller (45 min). Then run the `docs/METRICS.md` funnel and return queries and paste the raw counts into the log. Zero is a result. |
+| Tue | 2.5 | Before session 1, commit to `signals.md` the day-7 review success you expect (one number) and the one thing a learner could do that would make you distrust "mastered". Keep the week 9 within-subject design: concept A in Ada, concept B as static text, counterbalanced. Have an agent build the 20-case blind sheet and the kappa script, and log agent hours versus yours. Run sessions 1–2, watched and not helped, and log each the same day. |
+| Wed | 2 | Session 3. Collect the second labels and compute kappa: second labeller vs you, and the OpenAI grader vs each of you. Read every disagreement. Write and push the one-pager. |
+| Thu–Fri | 0 | Off (24–25 Dec). |
+| Sat/Sun | 1 | Take the quiz, run `/eval 10`, push `evals/results/`, then `/log` with hours and a tutor rating. |
 
 ## Tutor checks
 
-- Ada says a learner has "mastered" a concept. What evidence would convince a sceptical researcher, and do you have it?
-- Measure a model grader's agreement with your own labels on 20 cases, then with a second person's.
-- Your day-7 number will come from a handful of people. Before you see it, what can you claim, and what can't you?
-- **User evidence (weakest dimension, at 1 for eight weeks; judgment was targeted last week):** before session 1, write the day-7 review success you expect for Ada concepts vs static ones, as two numbers. Also write the one thing a learner could do in a session that would make you change Ada before week 10. Commit both before Wednesday.
-- No quiz review question: `evals/results/learner.csv` still doesn't exist. Friday's quiz creates it.
+- Your day-7 number will come from 3 to 5 people. Before you see it, write what you can claim and what you can't.
+- A change raises lesson completion but lowers day-7 review success. Do you ship it? Defend the decision with numbers.
+- At step 20 of a long Ada tutoring session, what stays in context, and what gets summarised or dropped?
+- **Communication (at 1 for nine weeks, with no prose of yours in the repo; user evidence and judgment were targeted in weeks 8 and 9):** write the one-pager's first three sentences before Tuesday's first session, as the claim you expect to make. On Wednesday, rewrite them so that a researcher could act on them after one read. Keep both versions in the commit.
+- No quiz review question: `evals/results/learner.csv` still doesn't exist. This week's quiz creates it.
 
 ## Reading
 
-["Tracing the thoughts of a large language model"](https://www.anthropic.com/research/tracing-thoughts-language-model). Run `/explain-back` on one claim, and note one product it makes cheaper to test. That note seeds essay 3 in week 11.
+[Claude's constitution](https://www.anthropic.com/constitution) and the [Responsible Scaling Policy](https://www.anthropic.com/responsible-scaling-policy). Run `/explain-back` on one constitution claim that bears on a tutor, such as honesty or not encouraging unhealthy reliance. Add a sentence on what it implies for a learner Ada wrongly marks as mastered. Writing: the outcome-eval one-pager above.
 
 ## User touchpoint
 
-Five asks, three sessions minimum: Evan, Luke and Will (asked 11 Nov, never watched) plus two people who aren't technical. Book them Monday for Wed/Thu, on Ada's live site in guest mode. You also need one second labeller. **If nobody is booked by Monday night,** that's the week's main finding. Write it in the log on Tuesday, and spend Wednesday getting bookings rather than building.
+Five asks, three watched sessions minimum: Evan, Luke and Will (asked 11 Nov and never watched), plus two people who aren't technical. Use Ada's live site in guest mode, on Tue 22 or Wed 23 Dec. You also need one second labeller. **If nobody is booked by Monday night,** write that in the log on Tuesday as the week's finding, and spend Tuesday getting bookings.
 
 ## Next week
 
-Week 10 (holiday, 8 hours): day-7 reviews come due for this week's learners, so report review success Ada vs static, with counts. Grow toward the rewritten user target and run the `docs/METRICS.md` funnel.
+Week 11, 28 Dec to 3 Jan: day-7 reviews fall due for this week's learners, so report review success for Ada vs static, with counts. Do one 20-minute readout to an AI research or product person, and log it in `signals.md`.
